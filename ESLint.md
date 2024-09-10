@@ -1,7 +1,7 @@
 ### install
 * npm install -D eslint@8.24.0 eslint-config-prettier@8.5.0
 
-### Create this file called .eslintrc.json.
+### Create file .eslintrc.json.
 
 ```json
 {
