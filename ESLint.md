@@ -30,6 +30,7 @@
 ### ESLint + React
 
 * npm install -D eslint-plugin-import@2.26.0 eslint-plugin-jsx-a11y@6.6.1 eslint-plugin-react@7.31.8
+* npm install -D eslint-plugin-react-hooks@4.6.0
 
 ```json
 {
@@ -37,6 +38,7 @@
     "eslint:recommended",
     "plugin:import/errors",
     "plugin:react/recommended",
+    "plugin:react-hooks/recommended"
     "plugin:jsx-a11y/recommended",
     "prettier"
   ],
