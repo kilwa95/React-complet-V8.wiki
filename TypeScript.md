@@ -76,4 +76,5 @@
 }
 
 ```
-
+# add "typecheck" to pacake.json
+* "typecheck": "tsc --noEmit"
