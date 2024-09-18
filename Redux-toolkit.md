@@ -1,1 +1,4 @@
-# ss
+# Installation
+
+* npm install @reduxjs/toolkit@1.8.6 react-redux@8.0.4
+
