@@ -4,4 +4,12 @@
 
 ### In your package.json
 
-* "test": "vitest"
+"test": "vitest"
+
+### add to your vite.config.js
+
+```json
+test: {
+  environment: "happy-dom",
+},
+```
