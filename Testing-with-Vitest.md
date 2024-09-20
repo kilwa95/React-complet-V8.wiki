@@ -1,3 +1,7 @@
 # installation
 
 * npm install -D vitest@0.24.3 @testing-library/react@13.4.0 happy-dom@7.6.0
+
+### In your package.json
+
+* "test": "vitest"
