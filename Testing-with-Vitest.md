@@ -13,3 +13,6 @@ test: {
   environment: "happy-dom",
 },
 ```
+
+### Moack Library
+* npm i  -D vitest-fetch-mock@0.2.1
