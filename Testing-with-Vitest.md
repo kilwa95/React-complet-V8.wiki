@@ -8,7 +8,7 @@
 
 ### add to your vite.config.js
 
-```json
+```
 test: {
   environment: "happy-dom",
 },
