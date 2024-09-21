@@ -14,5 +14,11 @@ test: {
 },
 ```
 
-### Moack Library
+# Moack Library
 * npm i  -D vitest-fetch-mock@0.2.1
+##  putting this in our vite.config.js
+
+```
+setupFiles: ["./setupVitest.js"],
+```
+
